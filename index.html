@@ -1,1371 +1,802 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Happy 8 Months, Babu ❤️ | Our Secret Romantic Garden</title>
-  
-  <!-- Romantic & Devanagari Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Hind+Siliguri:wght@400;500;600;700&family=Kalam:wght@300;400;700&family=Montserrat:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,600;0,800;1,400;1,600&family=Rozha+One&family=Yatra+One&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Us: The Eight-Month Chapter ♥</title>
+    <!-- Google Fonts: Cormorant Garamond for elegant serif text, Montserrat for modern clean UI -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-cream: #FFFDF9;
+            --blush-pink: #FFB7B2;
+            --rose-gold: #D4AF37;
+            --charcoal: #2C2C2C;
+            --soft-grey: #777777;
+            --glass-bg: rgba(255, 255, 255, 0.65);
+            --glass-border: rgba(212, 175, 55, 0.25);
+        }
 
-  <style>
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    :root {
-      --rose-dark: #4A040D;
-      --rose-deep: #6B0F1A;
-      --rose-crimson: #9B111E;
-      --rose-ruby: #C9184A;
-      --rose-coral: #FF4D6D;
-      --rose-pink: #FF758F;
-      --rose-soft: #FFCCD5;
-      --rose-blush: #FFF0F3;
-      
-      --gold-deep: #B8860B;
-      --gold-primary: #D4AF37;
-      --gold-light: #F9E79F;
-      --gold-glow: rgba(212, 175, 55, 0.45);
-      
-      --leaf-deep: #1B4332;
-      --leaf-emerald: #2D6A4F;
-      --leaf-sage: #52B788;
-      
-      --text-dark: #3A050E;
-      --text-gold: #9E782F;
-      --text-soft: #632626;
-      
-      --font-title: 'Great Vibes', cursive;
-      --font-heading: 'Playfair Display', serif;
-      --font-hindi-poetic: 'Rozha One', 'Noto Serif Devanagari', serif;
-      --font-hindi-hand: 'Kalam', cursive;
-      --font-bengali: 'Hind Siliguri', sans-serif;
-      --font-body: 'Cormorant Garamond', serif;
-      --font-sans: 'Montserrat', sans-serif;
-      
-      --glass-bg: rgba(255, 240, 243, 0.88);
-      --glass-border: rgba(212, 175, 55, 0.42);
-      --glass-shadow: 0 20px 50px rgba(107, 15, 26, 0.22), 0 0 35px rgba(255, 182, 193, 0.35);
-    }
+        html {
+            scroll-behavior: smooth;
+        }
 
-    html {
-      scroll-behavior: smooth;
-      font-size: 16px;
-    }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--charcoal);
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+        }
 
-    body {
-      background-color: #120104;
-      color: var(--text-dark);
-      font-family: var(--font-body);
-      overflow-x: hidden;
-      min-height: 100vh;
-      position: relative;
-      line-height: 1.6;
-    }
+        /* Ambient floating elements background layer */
+        #ambient-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+            background: radial-gradient(circle at 50% 50%, rgba(255, 253, 249, 0) 0%, rgba(255, 183, 178, 0.05) 100%);
+        }
 
-    .garden-master-bg {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      z-index: -3;
-      pointer-events: none;
-      background: 
-        radial-gradient(circle at 10% 20%, rgba(201, 24, 74, 0.38) 0%, transparent 40%),
-        radial-gradient(circle at 90% 80%, rgba(155, 17, 30, 0.45) 0%, transparent 45%),
-        radial-gradient(circle at 50% 50%, rgba(107, 15, 26, 0.8) 0%, #120104 100%);
-    }
+        /* SVG Heart Particles */
+        .heart-particle {
+            position: absolute;
+            pointer-events: none;
+            will-change: transform, opacity;
+        }
 
-    .garden-layer-roses {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      z-index: -2;
-      pointer-events: none;
-      opacity: 0.35;
-      background-image: 
-        radial-gradient(circle at 50% 50%, #ff8fa3 1.5px, transparent 1.5px),
-        radial-gradient(circle at 20% 80%, #ffd700 1.2px, transparent 1.2px);
-      background-size: 70px 70px, 45px 45px;
-    }
+        @keyframes floatUp {
+            0% {
+                transform: translateY(110vh) scale(0.5) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-10vh) scale(1.2) rotate(360deg);
+                opacity: 0;
+            }
+        }
 
-    .garden-glow-orb {
-      position: fixed;
-      width: 350px;
-      height: 350px;
-      border-radius: 50%;
-      filter: blur(80px);
-      pointer-events: none;
-      z-index: -1;
-      opacity: 0.45;
-      animation: pulseGlow 10s ease-in-out infinite alternate;
-    }
-    .glow-1 { top: -100px; left: -100px; background: rgba(255, 77, 109, 0.5); }
-    .glow-2 { bottom: -100px; right: -100px; background: rgba(212, 175, 55, 0.4); animation-delay: 4s; }
-    .glow-3 { top: 40%; left: 50%; transform: translate(-50%, -50%); background: rgba(201, 24, 74, 0.3); animation-delay: 2s; }
+        @keyframes sway {
+            0% {
+                margin-left: 0;
+            }
+            100% {
+                margin-left: 35px;
+            }
+        }
 
-    @keyframes pulseGlow {
-      0% { transform: scale(0.9); opacity: 0.35; }
-      100% { transform: scale(1.15); opacity: 0.55; }
-    }
+        /* Main Content Container */
+        .content-container {
+            position: relative;
+            z-index: 2;
+        }
 
-    .floral-corner {
-      position: fixed;
-      pointer-events: none;
-      z-index: 2;
-      opacity: 0.9;
-      filter: drop-shadow(0 8px 25px rgba(0,0,0,0.7));
-    }
-    .floral-corner-tl { top: -15px; left: -15px; width: 260px; }
-    .floral-corner-tr { top: -15px; right: -15px; width: 260px; transform: scaleX(-1); }
-    .floral-corner-bl { bottom: -15px; left: -15px; width: 240px; transform: scaleY(-1); }
-    .floral-corner-br { bottom: -15px; right: -15px; width: 240px; transform: scale(-1, -1); }
+        /* Section 1: Hero Cover Page */
+        .hero-section {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+        }
 
-    @media (max-width: 768px) {
-      .floral-corner-tl, .floral-corner-tr { width: 170px; }
-      .floral-corner-bl, .floral-corner-br { width: 150px; }
-    }
+        /* Subtle floral frame decoration */
+        .floral-corner-tl {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 120px;
+            opacity: 0.15;
+            pointer-events: none;
+        }
+        .floral-corner-br {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            width: 120px;
+            opacity: 0.15;
+            pointer-events: none;
+            transform: scale(-1);
+        }
 
-    #petals-canvas {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      z-index: 10;
-      pointer-events: none;
-    }
+        .hero-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4.8rem;
+            font-weight: 300;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            color: var(--charcoal);
+            margin-bottom: 15px;
+            animation: fadeInDown 1.8s ease;
+        }
 
-    .audio-dock {
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      z-index: 1000;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      background: rgba(45, 5, 14, 0.92);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1.5px solid var(--gold-primary);
-      padding: 8px 18px 8px 10px;
-      border-radius: 50px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.6), 0 0 20px var(--gold-glow);
-      cursor: pointer;
-      transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    }
-    .audio-dock:hover {
-      transform: scale(1.05) translateY(-2px);
-      box-shadow: 0 14px 40px rgba(201, 24, 74, 0.5), 0 0 25px var(--gold-primary);
-    }
-    .vinyl-disc {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: radial-gradient(circle, #ffe6eb 12%, #c9184a 28%, #380309 68%, #d4af37 95%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      box-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
-      transition: transform 0.5s ease;
-    }
-    .vinyl-disc.spinning {
-      animation: spinVinyl 6s linear infinite;
-    }
-    @keyframes spinVinyl {
-      100% { transform: rotate(360deg); }
-    }
-    .vinyl-disc span { font-size: 17px; }
-    .audio-info { display: flex; flex-direction: column; }
-    .audio-title {
-      font-family: var(--font-bengali);
-      font-size: 13px;
-      font-weight: 600;
-      color: #fff;
-      white-space: nowrap;
-      max-width: 170px;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .audio-status {
-      font-size: 11px;
-      color: var(--gold-light);
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
-    .music-bar {
-      display: inline-block;
-      width: 3px;
-      height: 10px;
-      background: var(--gold-primary);
-      border-radius: 2px;
-      animation: soundBars 0.8s ease-in-out infinite alternate;
-    }
-    .music-bar:nth-child(2) { animation-delay: 0.2s; height: 14px; }
-    .music-bar:nth-child(3) { animation-delay: 0.4s; height: 8px; }
-    .music-bar.paused { animation-play-state: paused; height: 4px; }
+        .hero-sub {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--soft-grey);
+            margin-bottom: 50px;
+            animation: fadeInUp 2s ease;
+        }
 
-    @keyframes soundBars {
-      0% { height: 4px; }
-      100% { height: 15px; }
-    }
+        .heart-scroll-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            outline: none;
+            animation: pulse 2.5s infinite;
+        }
 
-    #song-config-modal {
-      position: fixed;
-      bottom: 85px;
-      right: 24px;
-      background: rgba(30, 3, 8, 0.96);
-      border: 1.5px solid var(--gold-primary);
-      border-radius: 20px;
-      padding: 18px;
-      width: 310px;
-      z-index: 1001;
-      display: none;
-      box-shadow: 0 15px 40px rgba(0,0,0,0.8), 0 0 25px rgba(212, 175, 55, 0.3);
-      font-family: var(--font-sans);
-      color: #fff;
-    }
-    #song-config-modal.show { display: block; animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
-    @keyframes popIn {
-      0% { opacity: 0; transform: translateY(15px) scale(0.95); }
-      100% { opacity: 1; transform: translateY(0) scale(1); }
-    }
-    #song-config-modal h4 {
-      font-size: 14px;
-      color: var(--gold-light);
-      margin-bottom: 10px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .bengali-preset-btn {
-      background: rgba(201, 24, 74, 0.25);
-      border: 1px solid var(--rose-coral);
-      color: #fff;
-      font-family: var(--font-bengali);
-      font-size: 12px;
-      padding: 5px 8px;
-      border-radius: 8px;
-      margin: 3px 0;
-      width: 100%;
-      text-align: left;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-    .bengali-preset-btn:hover { background: var(--rose-ruby); }
-    #song-config-modal input[type="file"], #song-config-modal input[type="text"] {
-      width: 100%;
-      margin: 6px 0;
-      padding: 7px 10px;
-      border-radius: 8px;
-      border: 1px solid #c9184a;
-      background: #200409;
-      color: #fff;
-      font-size: 12px;
-    }
-    #song-config-modal button.apply-btn {
-      background: linear-gradient(135deg, var(--rose-ruby), var(--rose-crimson));
-      color: #fff;
-      border: 1px solid var(--gold-primary);
-      padding: 8px 12px;
-      border-radius: 8px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      margin-top: 8px;
-      width: 100%;
-    }
+        .heart-scroll-btn svg {
+            fill: var(--blush-pink);
+            width: 55px;
+            height: 55px;
+            transition: transform 0.3s ease, fill 0.3s ease;
+        }
 
-    #opening-screen {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      z-index: 999;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: radial-gradient(circle at center, #35040d 0%, #120104 100%);
-      transition: opacity 1.2s cubic-bezier(0.77, 0, 0.175, 1), visibility 1.2s;
-      padding: 20px;
-    }
-    #opening-screen.opened {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
+        .heart-scroll-btn:hover svg {
+            fill: var(--rose-gold);
+            transform: scale(1.15);
+        }
 
-    .opening-card {
-      position: relative;
-      max-width: 680px;
-      width: 100%;
-      background: rgba(255, 240, 243, 0.94);
-      backdrop-filter: blur(22px);
-      -webkit-backdrop-filter: blur(22px);
-      border: 2px solid var(--gold-primary);
-      border-radius: 32px;
-      padding: 50px 36px;
-      text-align: center;
-      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.85), 0 0 50px rgba(212, 175, 55, 0.45);
-      animation: floatSlow 6s ease-in-out infinite;
-    }
+        /* Section 2: Three-Photo Memory Grid */
+        .memory-section {
+            padding: 120px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            text-align: center;
+        }
 
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-8px); }
-    }
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.2rem;
+            font-weight: 400;
+            color: var(--charcoal);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
 
-    .opening-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: linear-gradient(135deg, var(--rose-crimson), var(--rose-deep));
-      color: var(--gold-light);
-      padding: 6px 22px;
-      border-radius: 50px;
-      font-size: 13px;
-      font-family: var(--font-sans);
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-      border: 1px solid var(--gold-primary);
-      box-shadow: 0 4px 15px rgba(201, 24, 74, 0.4);
-    }
+        .section-title::after {
+            content: '';
+            width: 50px;
+            height: 1px;
+            background-color: var(--rose-gold);
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
 
-    .opening-title {
-      font-family: var(--font-title);
-      font-size: 46px;
-      color: var(--rose-deep);
-      line-height: 1.25;
-      margin-bottom: 12px;
-      text-shadow: 0 2px 8px rgba(201, 24, 74, 0.2);
-    }
+        .section-subtitle {
+            font-size: 0.95rem;
+            font-weight: 300;
+            color: var(--soft-grey);
+            margin-bottom: 60px;
+            letter-spacing: 1px;
+        }
 
-    .opening-subtitle {
-      font-family: var(--font-heading);
-      font-size: 28px;
-      font-weight: 700;
-      color: var(--rose-crimson);
-      margin-bottom: 14px;
-      letter-spacing: 1px;
-    }
+        .polaroid-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            justify-items: center;
+            align-items: center;
+        }
 
-    .opening-babu-tag {
-      font-family: var(--font-title);
-      font-size: 34px;
-      color: var(--gold-deep);
-      margin-bottom: 20px;
-      display: block;
-      text-shadow: 0 1px 4px rgba(212, 175, 55, 0.3);
-    }
+        .polaroid-frame {
+            background-color: #ffffff;
+            padding: 16px 16px 28px 16px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+            border-radius: 2px;
+            max-width: 320px;
+            transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.5s ease;
+            position: relative;
+            border: 1px solid rgba(0,0,0,0.02);
+        }
 
-    .opening-hindi-line {
-      font-family: var(--font-hindi-poetic);
-      font-size: 21px;
-      color: var(--text-dark);
-      line-height: 1.7;
-      margin-bottom: 35px;
-      padding: 0 10px;
-    }
+        .polaroid-frame img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            filter: contrast(1.02) sepia(0.04);
+            border-bottom: 1px solid #f9f9f9;
+        }
 
-    .enter-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      background: linear-gradient(135deg, #c9184a, #800f2f, #4a040d);
-      color: #fff;
-      font-family: var(--font-sans);
-      font-size: 18px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      padding: 16px 44px;
-      border-radius: 50px;
-      border: 2px solid var(--gold-primary);
-      cursor: pointer;
-      box-shadow: 0 10px 30px rgba(201, 24, 74, 0.6), 0 0 25px var(--gold-glow);
-      transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-      position: relative;
-      overflow: hidden;
-    }
-    .enter-btn::after {
-      content: '';
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: linear-gradient(60deg, transparent, rgba(255, 255, 255, 0.35), transparent);
-      transform: rotate(30deg);
-      animation: shineBtn 3.5s infinite;
-    }
-    @keyframes shineBtn {
-      0% { transform: translateX(-100%) rotate(30deg); }
-      30%, 100% { transform: translateX(100%) rotate(30deg); }
-    }
-    .enter-btn:hover {
-      transform: scale(1.06) translateY(-3px);
-      box-shadow: 0 15px 40px rgba(201, 24, 74, 0.8), 0 0 35px var(--gold-primary);
-    }
+        .polaroid-caption {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.45rem;
+            margin-top: 18px;
+            color: var(--charcoal);
+            font-weight: 500;
+        }
 
-    .main-wrapper {
-      position: relative;
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 60px 20px 120px 20px;
-      z-index: 5;
-    }
+        /* Asymmetric artistic rotations */
+        .polaroid-grid .polaroid-frame:nth-child(1) {
+            transform: rotate(-3.5deg);
+        }
+        .polaroid-grid .polaroid-frame:nth-child(2) {
+            transform: rotate(2deg) translateY(-10px);
+        }
+        .polaroid-grid .polaroid-frame:nth-child(3) {
+            transform: rotate(-1.5deg);
+        }
 
-    .romantic-card {
-      position: relative;
-      background: var(--glass-bg);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1.5px solid var(--glass-border);
-      border-radius: 30px;
-      padding: 48px 36px;
-      margin-bottom: 60px;
-      box-shadow: var(--glass-shadow);
-      text-align: center;
-      transition: transform 0.4s ease, box-shadow 0.4s ease;
-    }
-    .romantic-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 25px 65px rgba(107, 15, 26, 0.28), 0 0 35px rgba(255, 182, 193, 0.4);
-    }
+        .polaroid-frame:hover {
+            transform: scale(1.06) rotate(0deg) translateY(-5px) !important;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+            z-index: 10;
+        }
 
-    .card-rose-accent {
-      position: absolute;
-      font-size: 26px;
-      opacity: 0.85;
-      filter: drop-shadow(0 2px 5px rgba(0,0,0,0.2));
-    }
-    .cra-tl { top: 14px; left: 16px; }
-    .cra-tr { top: 14px; right: 16px; }
-    .cra-bl { bottom: 14px; left: 16px; }
-    .cra-br { bottom: 14px; right: 16px; }
+        /* Section 3: The Poetic Core */
+        .poetry-section {
+            padding: 100px 20px;
+            background: linear-gradient(180deg, transparent, rgba(255, 183, 178, 0.08), transparent);
+            text-align: center;
+        }
 
-    .garden-header {
-      text-align: center;
-      margin-bottom: 50px;
-    }
-    .garden-subtitle-top {
-      font-family: var(--font-title);
-      font-size: 40px;
-      color: var(--gold-light);
-      text-shadow: 0 0 15px rgba(212, 175, 55, 0.8);
-      margin-bottom: 8px;
-    }
-    .garden-main-title {
-      font-family: var(--font-heading);
-      font-size: 44px;
-      color: #fff;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      text-shadow: 0 4px 20px rgba(0,0,0,0.8), 0 0 35px rgba(201, 24, 74, 0.85);
-      margin-bottom: 14px;
-    }
-    .garden-anniversary-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      background: rgba(45, 5, 14, 0.88);
-      border: 1px solid var(--gold-primary);
-      padding: 8px 24px;
-      border-radius: 50px;
-      color: var(--gold-light);
-      font-family: var(--font-sans);
-      font-size: 14px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
-    }
-    .garden-anniversary-pill strong {
-      color: #ff758f;
-      font-size: 15px;
-    }
+        .poetry-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 60px 40px;
+            max-width: 820px;
+            margin: 0 auto;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.03);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
 
-    .love-timer-container {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      margin-top: 25px;
-      flex-wrap: wrap;
-    }
-    .timer-block {
-      background: rgba(255, 240, 243, 0.92);
-      border: 1px solid var(--gold-primary);
-      border-radius: 18px;
-      padding: 12px 18px;
-      min-width: 90px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
-    }
-    .timer-num {
-      font-family: var(--font-heading);
-      font-size: 28px;
-      font-weight: 800;
-      color: var(--rose-crimson);
-      display: block;
-      line-height: 1.1;
-    }
-    .timer-label {
-      font-family: var(--font-sans);
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--text-soft);
-      font-weight: 600;
-    }
+        .shayari-devanagari {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.1rem;
+            font-weight: 600;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            color: var(--charcoal);
+            letter-spacing: 0.5px;
+        }
 
-    .message-heading {
-      font-family: var(--font-title);
-      font-size: 50px;
-      color: var(--rose-crimson);
-      margin-bottom: 24px;
-      text-shadow: 0 2px 10px rgba(201, 24, 74, 0.2);
-    }
-    .message-hindi-poem {
-      font-family: var(--font-hindi-poetic);
-      font-size: 24px;
-      color: var(--text-dark);
-      line-height: 1.95;
-      font-weight: 400;
-      white-space: pre-line;
-      padding: 0 10px;
-    }
+        .shayari-translit {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.35rem;
+            line-height: 1.7;
+            color: var(--rose-gold);
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
 
-    .quote-card {
-      background: linear-gradient(135deg, rgba(255, 240, 243, 0.95), rgba(255, 220, 230, 0.92));
-      border: 2px solid var(--gold-primary);
-      position: relative;
-      overflow: visible;
-    }
-    .quote-wreath {
-      position: absolute;
-      top: -35px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: #170104;
-      border: 2px solid var(--gold-primary);
-      color: var(--gold-light);
-      padding: 6px 22px;
-      border-radius: 50px;
-      font-family: var(--font-title);
-      font-size: 26px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      white-space: nowrap;
-    }
-    .quote-symbol {
-      font-size: 55px;
-      color: var(--gold-deep);
-      opacity: 0.35;
-      line-height: 0;
-      margin: 20px 0 10px 0;
-      display: block;
-      font-family: serif;
-    }
-    .quote-hindi-text {
-      font-family: var(--font-hindi-poetic);
-      font-size: 26px;
-      color: var(--rose-deep);
-      line-height: 1.85;
-      font-weight: 600;
-      margin: 15px 0 25px 0;
-      text-shadow: 0 1px 4px rgba(212, 175, 55, 0.3);
-    }
-    .orbiting-heart {
-      position: absolute;
-      font-size: 22px;
-      animation: orbitFloat 4s ease-in-out infinite alternate;
-    }
-    .oh-1 { top: 20px; left: 25px; animation-delay: 0s; }
-    .oh-2 { top: 20px; right: 25px; animation-delay: 1s; }
-    .oh-3 { bottom: 20px; left: 30px; animation-delay: 2s; }
-    .oh-4 { bottom: 20px; right: 30px; animation-delay: 3s; }
+        .shayari-translation {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 300;
+            line-height: 1.6;
+            color: var(--soft-grey);
+            max-width: 650px;
+            margin: 0 auto;
+            letter-spacing: 0.5px;
+        }
 
-    @keyframes orbitFloat {
-      0% { transform: translateY(0) scale(0.9); opacity: 0.6; }
-      100% { transform: translateY(-12px) scale(1.2); opacity: 1; filter: drop-shadow(0 0 10px #ff4d6d); }
-    }
+        /* Section 4: Interactive Secret Reveal Envelope */
+        .envelope-section {
+            padding: 120px 20px;
+            text-align: center;
+        }
 
-    .gallery-title-box { margin-bottom: 30px; }
-    .gallery-title {
-      font-family: var(--font-title);
-      font-size: 46px;
-      color: var(--rose-crimson);
-      margin-bottom: 6px;
-    }
-    .gallery-subtitle {
-      font-family: var(--font-sans);
-      font-size: 13px;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      color: var(--text-soft);
-      font-weight: 600;
-    }
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 24px;
-      margin-top: 25px;
-    }
-    .photo-frame {
-      position: relative;
-      background: #fff;
-      border: 3px solid var(--gold-light);
-      border-radius: 22px;
-      padding: 10px;
-      box-shadow: 0 10px 25px rgba(107, 15, 26, 0.15), 0 0 15px rgba(212, 175, 55, 0.25);
-      cursor: pointer;
-      overflow: hidden;
-      transition: all 0.35s ease;
-    }
-    .photo-frame:hover {
-      transform: translateY(-8px) scale(1.02);
-      border-color: var(--gold-primary);
-      box-shadow: 0 18px 40px rgba(201, 24, 74, 0.35), 0 0 25px var(--gold-glow);
-    }
-    .photo-img-wrap {
-      width: 100%;
-      height: 230px;
-      border-radius: 14px;
-      overflow: hidden;
-      position: relative;
-      background: linear-gradient(135deg, #ffd1dc, #ffe6eb);
-    }
-    .photo-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s ease;
-    }
-    .photo-frame:hover .photo-img-wrap img {
-      transform: scale(1.08);
-    }
-    .photo-frame-decor {
-      position: absolute;
-      bottom: 8px;
-      right: 8px;
-      font-size: 18px;
-      z-index: 2;
-      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
-    }
-    .photo-caption-bar {
-      margin-top: 10px;
-      font-family: var(--font-bengali);
-      font-size: 15px;
-      font-weight: 600;
-      color: var(--rose-deep);
-    }
+        .envelope-wrapper {
+            margin: 50px auto;
+            width: 320px;
+            height: 200px;
+            background: #ffb7b2;
+            position: relative;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+            border-radius: 4px;
+            cursor: pointer;
+            perspective: 1200px;
+            transition: transform 0.4s ease;
+        }
 
-    .gallery-upload-trigger {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 25px;
-      background: rgba(255, 255, 255, 0.9);
-      border: 1px dashed var(--gold-primary);
-      padding: 10px 24px;
-      border-radius: 50px;
-      font-family: var(--font-sans);
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--rose-crimson);
-      cursor: pointer;
-      transition: all 0.3s ease;
-    }
-    .gallery-upload-trigger:hover {
-      background: #fff;
-      border-color: var(--rose-ruby);
-      transform: scale(1.03);
-    }
+        .envelope-wrapper:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
 
-    #lightbox-modal {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background: rgba(15, 2, 5, 0.94);
-      backdrop-filter: blur(15px);
-      -webkit-backdrop-filter: blur(15px);
-      z-index: 2000;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      opacity: 0;
-      transition: opacity 0.3s ease;
-    }
-    #lightbox-modal.active { display: flex; opacity: 1; }
-    .lightbox-content {
-      position: relative;
-      max-width: 580px;
-      width: 100%;
-      background: var(--glass-bg);
-      border: 2px solid var(--gold-primary);
-      border-radius: 24px;
-      padding: 18px;
-      text-align: center;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.8), 0 0 40px var(--gold-primary);
-      animation: modalPop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    }
-    @keyframes modalPop {
-      0% { transform: scale(0.85); opacity: 0; }
-      100% { transform: scale(1); opacity: 1; }
-    }
-    .lightbox-img-holder {
-      width: 100%;
-      max-height: 60vh;
-      border-radius: 16px;
-      overflow: hidden;
-      background: #000;
-    }
-    .lightbox-img-holder img {
-      width: 100%;
-      height: 100%;
-      max-height: 60vh;
-      object-fit: contain;
-    }
-    .lightbox-caption {
-      margin-top: 15px;
-      font-family: var(--font-bengali);
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--rose-crimson);
-    }
-    .lightbox-close {
-      position: absolute;
-      top: -16px;
-      right: -16px;
-      width: 38px;
-      height: 38px;
-      background: #fff;
-      color: var(--rose-deep);
-      border: 2px solid var(--gold-primary);
-      border-radius: 50%;
-      font-size: 18px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
-    }
+        .envelope-flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 0;
+            border-left: 160px solid transparent;
+            border-right: 160px solid transparent;
+            border-top: 105px solid #ff9d92;
+            transform-origin: top;
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            z-index: 4;
+            border-radius: 4px 4px 0 0;
+        }
 
-    .letter-card {
-      background: #fffbf9;
-      background-image: 
-        radial-gradient(circle at 10% 10%, rgba(212, 175, 55, 0.08) 0%, transparent 40%),
-        radial-gradient(circle at 90% 90%, rgba(201, 24, 74, 0.08) 0%, transparent 40%);
-      border: 2px solid #e2c275;
-      border-radius: 26px;
-      padding: 55px 42px;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.25), inset 0 0 40px rgba(226, 194, 117, 0.25);
-      position: relative;
-    }
-    .letter-stamp {
-      position: absolute;
-      top: 25px;
-      right: 30px;
-      width: 58px;
-      height: 68px;
-      border: 2px dashed var(--gold-primary);
-      padding: 4px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      background: rgba(255, 240, 243, 0.8);
-      border-radius: 6px;
-      transform: rotate(6deg);
-    }
-    .letter-stamp span { font-size: 24px; }
-    .letter-stamp small { font-size: 9px; font-weight: 700; color: var(--rose-crimson); }
+        .envelope-pocket {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 0;
+            border-left: 160px solid #ffe3e1;
+            border-right: 160px solid #ffe3e1;
+            border-bottom: 100px solid #ffb7b2;
+            z-index: 3;
+            border-radius: 0 0 4px 4px;
+        }
 
-    .letter-heading {
-      font-family: var(--font-title);
-      font-size: 48px;
-      color: var(--rose-deep);
-      margin-bottom: 25px;
-    }
-    .letter-body {
-      font-family: var(--font-hindi-poetic);
-      font-size: 21px;
-      color: #381519;
-      line-height: 2;
-      text-align: left;
-      white-space: pre-line;
-      padding: 0 15px;
-    }
-    .letter-wax-seal {
-      margin-top: 35px;
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      background: linear-gradient(135deg, #a71d2a, #6b0f1a);
-      color: var(--gold-light);
-      padding: 10px 28px;
-      border-radius: 50px;
-      border: 2px solid var(--gold-primary);
-      font-family: var(--font-title);
-      font-size: 24px;
-      box-shadow: 0 6px 20px rgba(107, 15, 26, 0.4);
-    }
+        .inner-letter {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            width: 290px;
+            height: 170px;
+            background: #ffffff;
+            border-radius: 2px;
+            padding: 25px;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.02);
+            z-index: 2;
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1), top 0.6s, height 0.6s, width 0.6s, left 0.6s;
+            overflow: hidden;
+        }
 
-    .showcase-card {
-      background: linear-gradient(135deg, rgba(65, 5, 16, 0.96), rgba(25, 2, 6, 0.96));
-      border: 2.5px solid var(--gold-primary);
-      border-radius: 34px;
-      padding: 60px 35px;
-      box-shadow: 0 25px 70px rgba(0,0,0,0.85), 0 0 55px rgba(201, 24, 74, 0.65), inset 0 0 30px rgba(212, 175, 55, 0.25);
-    }
-    .showcase-rose-cluster {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      font-size: 34px;
-      margin-bottom: 20px;
-      animation: pulseFlowers 3s ease-in-out infinite alternate;
-    }
-    @keyframes pulseFlowers {
-      0% { transform: scale(0.95); }
-      100% { transform: scale(1.08); filter: drop-shadow(0 0 12px #ff4d6d); }
-    }
-    .showcase-hindi-text {
-      font-family: var(--font-hindi-hand);
-      font-size: 32px;
-      color: #fff;
-      line-height: 1.95;
-      font-weight: 700;
-      text-shadow: 0 0 18px rgba(255, 182, 193, 0.7), 0 2px 8px rgba(0,0,0,0.8);
-      white-space: pre-line;
-      margin: 15px 0;
-    }
-    .showcase-hindi-gold {
-      color: var(--gold-light);
-      text-shadow: 0 0 22px rgba(249, 231, 159, 0.85);
-    }
+        /* Open State Styling */
+        .envelope-wrapper.open .envelope-flap {
+            transform: rotateX(180deg);
+            z-index: 1;
+        }
 
-    .surprise-card {
-      background: rgba(255, 240, 243, 0.95);
-      border: 2px solid var(--gold-primary);
-      position: relative;
-    }
-    .surprise-title {
-      font-family: var(--font-title);
-      font-size: 48px;
-      color: var(--rose-crimson);
-      margin-bottom: 8px;
-    }
-    .surprise-prompt {
-      font-family: var(--font-sans);
-      font-size: 14px;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      color: var(--text-soft);
-      font-weight: 600;
-      margin-bottom: 25px;
-    }
+        .envelope-wrapper.open .inner-letter {
+            transform: translateY(-130px);
+            height: 420px;
+            width: 480px;
+            left: -80px;
+            z-index: 5;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.16);
+            overflow-y: auto;
+            border-radius: 8px;
+            padding: 35px 35px 25px 35px;
+        }
 
-    .rose-bloom-btn-wrap {
-      margin: 30px 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      cursor: pointer;
-    }
-    .big-rose-svg {
-      width: 145px;
-      height: 145px;
-      transition: transform 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-      filter: drop-shadow(0 10px 25px rgba(201, 24, 74, 0.5));
-    }
-    .rose-bloom-btn-wrap:hover .big-rose-svg {
-      transform: scale(1.12) rotate(5deg);
-    }
-    .rose-petal-path {
-      transform-origin: center;
-      transition: all 0.9s cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
+        /* Letter Inner Typography */
+        .letter-text {
+            opacity: 0;
+            transition: opacity 0.4s ease 0.3s;
+            text-align: left;
+        }
 
-    .rose-bloomed .petal-outer-1 { transform: scale(1.3) rotate(-15deg); }
-    .rose-bloomed .petal-outer-2 { transform: scale(1.35) rotate(15deg); }
-    .rose-bloomed .petal-outer-3 { transform: scale(1.4) translateY(-8px); }
-    .rose-bloomed .petal-mid { transform: scale(1.25); }
-    .rose-bloomed .big-rose-svg {
-      filter: drop-shadow(0 0 35px #ff4d6d) drop-shadow(0 0 50px var(--gold-primary));
-      transform: scale(1.22);
-    }
+        .envelope-wrapper.open .letter-text {
+            opacity: 1;
+        }
 
-    .tap-hint {
-      margin-top: 14px;
-      font-family: var(--font-sans);
-      font-size: 13px;
-      color: var(--rose-crimson);
-      font-weight: 600;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255, 255, 255, 0.85);
-      padding: 7px 20px;
-      border-radius: 30px;
-      border: 1px solid var(--gold-light);
-      animation: pulseBtn 2s infinite;
-    }
-    @keyframes pulseBtn {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.05); }
-    }
+        .letter-text h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.9rem;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 183, 178, 0.4);
+            padding-bottom: 8px;
+            color: var(--charcoal);
+            font-weight: 600;
+        }
 
-    #revealed-surprise-content {
-      display: none;
-      margin-top: 30px;
-      padding-top: 25px;
-      border-top: 2px dashed var(--gold-primary);
-      animation: fadeInReveal 1s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-    }
-    @keyframes fadeInReveal {
-      0% { opacity: 0; transform: translateY(20px) scale(0.95); }
-      100% { opacity: 1; transform: translateY(0) scale(1); }
-    }
+        .letter-text p {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.92rem;
+            font-weight: 300;
+            line-height: 1.65;
+            color: #4a4a4a;
+            margin-bottom: 15px;
+        }
 
-    .surprise-hindi-choice {
-      font-family: var(--font-hindi-poetic);
-      font-size: 26px;
-      color: var(--rose-deep);
-      line-height: 1.85;
-      font-weight: 700;
-      margin-bottom: 22px;
-    }
-    .surprise-infinity {
-      font-family: var(--font-heading);
-      font-size: 32px;
-      color: var(--rose-crimson);
-      font-weight: 800;
-      margin-bottom: 20px;
-      letter-spacing: 1px;
-    }
-    .surprise-final-promise {
-      font-family: var(--font-title);
-      font-size: 40px;
-      color: var(--gold-deep);
-      line-height: 1.3;
-      margin-top: 10px;
-    }
+        .letter-signature {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.45rem;
+            font-weight: 600;
+            color: var(--rose-gold);
+            margin-top: 25px;
+            text-align: right;
+        }
 
-    .garden-footer {
-      text-align: center;
-      margin-top: 40px;
-      color: var(--gold-light);
-      font-family: var(--font-sans);
-      font-size: 14px;
-      letter-spacing: 1px;
-    }
-    .garden-footer strong { color: #ff758f; }
+        /* Spotify Widget */
+        .spotify-container {
+            margin-top: 30px;
+            border-radius: 8px;
+            overflow: hidden;
+            display: none;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
 
-    #fireworks-canvas {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      pointer-events: none;
-      z-index: 1500;
-    }
+        .envelope-wrapper.open .spotify-container {
+            display: block;
+            opacity: 1;
+        }
 
-    @media (max-width: 600px) {
-      .opening-title { font-size: 34px; }
-      .opening-subtitle { font-size: 22px; }
-      .opening-hindi-line { font-size: 18px; }
-      .garden-main-title { font-size: 30px; }
-      .garden-subtitle-top { font-size: 28px; }
-      .message-heading { font-size: 36px; }
-      .message-hindi-poem { font-size: 19px; }
-      .quote-hindi-text { font-size: 21px; }
-      .letter-card { padding: 40px 20px; }
-      .letter-body { font-size: 18px; padding: 0; }
-      .showcase-hindi-text { font-size: 24px; }
-      .surprise-hindi-choice { font-size: 20px; }
-      .surprise-final-promise { font-size: 28px; }
-      .romantic-card { padding: 35px 20px; }
-      .audio-dock { bottom: 16px; right: 16px; padding: 6px 12px 6px 8px; }
-      .audio-title { max-width: 120px; font-size: 11px; }
-    }
-  </style>
+        /* Section 5: Real-Time Relationship Ticker & Footer */
+        .counter-section {
+            padding: 90px 20px;
+            text-align: center;
+        }
+
+        .counter-grid {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin: 40px auto;
+            max-width: 900px;
+        }
+
+        .counter-card {
+            background: var(--glass-bg);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 12px;
+            padding: 24px;
+            min-width: 160px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.02);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            transition: transform 0.3s;
+        }
+
+        .counter-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .counter-digits {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--rose-gold);
+            line-height: 1;
+        }
+
+        .counter-tag {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--soft-grey);
+            margin-top: 8px;
+        }
+
+        footer {
+            padding: 60px 20px;
+            text-align: center;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            background-color: rgba(255, 253, 249, 0.4);
+        }
+
+        .footer-note {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.7rem;
+            font-style: italic;
+            color: var(--charcoal);
+            font-weight: 500;
+        }
+
+        /* Animations keyframes */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-25px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(25px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+
+        /* Media Queries for Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 3.1rem; }
+            .hero-sub { font-size: 0.95rem; }
+            .section-title { font-size: 2.3rem; }
+            .section-subtitle { font-size: 0.85rem; }
+            
+            .polaroid-grid {
+                gap: 30px;
+            }
+            .polaroid-frame {
+                max-width: 280px;
+            }
+            .polaroid-frame img {
+                height: 230px;
+            }
+
+            .shayari-devanagari { font-size: 1.55rem; }
+            .shayari-translit { font-size: 1.15rem; }
+            .shayari-translation { font-size: 0.88rem; }
+
+            .envelope-wrapper.open .inner-letter {
+                width: 320px;
+                left: 0;
+                padding: 25px 20px;
+            }
+            .counter-grid {
+                gap: 15px;
+            }
+            .counter-card {
+                min-width: 130px;
+                padding: 16px;
+            }
+            .counter-digits {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
 </head>
 <body>
 
-  <!-- MASTER FLORAL BACKGROUND -->
-  <div class="garden-master-bg"></div>
-  <div class="garden-layer-roses"></div>
-  <div class="garden-glow-orb glow-1"></div>
-  <div class="garden-glow-orb glow-2"></div>
-  <div class="garden-glow-orb glow-3"></div>
+<!-- SVG Ambient Heart Container Layer -->
+<div id="ambient-background"></div>
 
-  <!-- CORNER FLORAL GARLANDS -->
-  <svg class="floral-corner floral-corner-tl" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M10 10 C 60 20, 100 60, 120 120 C 130 150, 160 180, 190 190" stroke="#2d6a4f" stroke-width="4" stroke-linecap="round"/>
-    <path d="M5 25 C 40 45, 70 85, 80 140" stroke="#1b4332" stroke-width="3" stroke-linecap="round"/>
-    <path d="M50 25 C 65 15, 80 25, 70 40 C 60 45, 45 35, 50 25 Z" fill="#40916c"/>
-    <path d="M95 70 C 115 60, 125 75, 115 90 C 100 95, 90 80, 95 70 Z" fill="#52b788"/>
-    <path d="M30 75 C 20 95, 35 110, 50 100 C 55 85, 40 70, 30 75 Z" fill="#2d6a4f"/>
-    <circle cx="35" cy="35" r="24" fill="#9b111e"/>
-    <circle cx="35" cy="35" r="18" fill="#c9184a"/>
-    <circle cx="35" cy="35" r="12" fill="#ff4d6d"/>
-    <circle cx="35" cy="35" r="6" fill="#ffccd5"/>
-    <circle cx="110" cy="50" r="18" fill="#c9184a"/>
-    <circle cx="110" cy="50" r="12" fill="#ff758f"/>
-    <circle cx="110" cy="50" r="6" fill="#fff0f3"/>
-    <circle cx="50" cy="115" r="16" fill="#e63946"/>
-    <circle cx="50" cy="115" r="10" fill="#ff8fa3"/>
-    <circle cx="50" cy="115" r="5" fill="#fff"/>
-    <polygon points="80,20 83,28 91,31 83,34 80,42 77,34 69,31 77,28" fill="#d4af37"/>
-    <polygon points="140,110 142,116 148,118 142,120 140,126 138,120 132,118 138,116" fill="#ffd700"/>
-  </svg>
+<div class="content-container">
 
-  <svg class="floral-corner floral-corner-tr" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M10 10 C 60 20, 100 60, 120 120 C 130 150, 160 180, 190 190" stroke="#2d6a4f" stroke-width="4" stroke-linecap="round"/>
-    <path d="M50 25 C 65 15, 80 25, 70 40 C 60 45, 45 35, 50 25 Z" fill="#40916c"/>
-    <circle cx="35" cy="35" r="24" fill="#9b111e"/>
-    <circle cx="35" cy="35" r="18" fill="#c9184a"/>
-    <circle cx="35" cy="35" r="12" fill="#ff4d6d"/>
-    <circle cx="35" cy="35" r="6" fill="#ffccd5"/>
-    <circle cx="110" cy="50" r="18" fill="#c9184a"/>
-    <circle cx="110" cy="50" r="12" fill="#ff758f"/>
-    <polygon points="80,20 83,28 91,31 83,34 80,42 77,34 69,31 77,28" fill="#d4af37"/>
-  </svg>
-
-  <svg class="floral-corner floral-corner-bl" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M10 10 C 60 20, 100 60, 120 120 C 130 150, 160 180, 190 190" stroke="#2d6a4f" stroke-width="4" stroke-linecap="round"/>
-    <path d="M50 25 C 65 15, 80 25, 70 40 C 60 45, 45 35, 50 25 Z" fill="#40916c"/>
-    <circle cx="35" cy="35" r="22" fill="#800f2f"/>
-    <circle cx="35" cy="35" r="15" fill="#c9184a"/>
-    <circle cx="35" cy="35" r="8" fill="#ff758f"/>
-    <circle cx="100" cy="60" r="16" fill="#ff4d6d"/>
-    <circle cx="100" cy="60" r="9" fill="#fff0f3"/>
-    <polygon points="70,30 72,36 78,38 72,40 70,46 68,40 62,38 68,36" fill="#d4af37"/>
-  </svg>
-
-  <svg class="floral-corner floral-corner-br" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M10 10 C 60 20, 100 60, 120 120 C 130 150, 160 180, 190 190" stroke="#2d6a4f" stroke-width="4" stroke-linecap="round"/>
-    <path d="M50 25 C 65 15, 80 25, 70 40 C 60 45, 45 35, 50 25 Z" fill="#40916c"/>
-    <circle cx="35" cy="35" r="22" fill="#800f2f"/>
-    <circle cx="35" cy="35" r="15" fill="#c9184a"/>
-    <circle cx="35" cy="35" r="8" fill="#ff758f"/>
-    <polygon points="70,30 72,36 78,38 72,40 70,46 68,40 62,38 68,36" fill="#d4af37"/>
-  </svg>
-
-  <canvas id="petals-canvas"></canvas>
-  <canvas id="fireworks-canvas"></canvas>
-
-  <!-- FLOATING AUDIO DOCK -->
-  <div class="audio-dock" id="audioDock" title="Click to play / pause romantic Bengali music">
-    <div class="vinyl-disc" id="vinylDisc">
-      <span>🌸</span>
-    </div>
-    <div class="audio-info">
-      <div class="audio-title" id="audioTitleDisplay">তুমি যাকে ভালোবাসো (Bengali Romantic Song)</div>
-      <div class="audio-status">
-        <span class="music-bar paused"></span>
-        <span class="music-bar paused"></span>
-        <span class="music-bar paused"></span>
-        <span id="audioStatusText" style="margin-left:4px;">Music Paused</span>
-      </div>
-    </div>
-    <span style="font-size:16px; margin-left:4px; opacity:0.75;" id="songSettingsBtn" title="Choose Bengali Song or Upload MP3">⚙️</span>
-  </div>
-
-  <div id="song-config-modal">
-    <h4><span>🎵 Romantic Bengali Songs</span> <span style="cursor:pointer;" onclick="toggleSongSettings()">✕</span></h4>
-    <p style="font-size:11px; opacity:0.8; margin-bottom:8px;">Choose a romantic Bengali song title or upload your audio file:</p>
-    
-    <button class="bengali-preset-btn" onclick="selectPresetSong('তুমি যাকে ভালোবাসো (Tumi Jaake Bhalobasho)')">❤️ তুমি যাকে ভালোবাসো (Tumi Jaake Bhalobasho)</button>
-    <button class="bengali-preset-btn" onclick="selectPresetSong('মন মাঝি রে (Mon Majhi Re)')">🌹 মন মাঝি রে (Mon Majhi Re)</button>
-    <button class="bengali-preset-btn" onclick="selectPresetSong('তোমাকে চাই (Tomake Chai)')">🌸 তোমাকে চাই (Tomake Chai)</button>
-    <button class="bengali-preset-btn" onclick="selectPresetSong('বোঝে না সে বোঝে না (Bojhena Shey Bojhena)')">💖 বোঝে না সে বোঝে না</button>
-
-    <div style="margin-top:8px; border-top: 1px dashed rgba(212,175,55,0.4); padding-top:8px;">
-      <p style="font-size:11px; opacity:0.8;">Upload local MP3 or paste direct audio link:</p>
-      <input type="file" id="audioFileInput" accept="audio/*" />
-      <input type="text" id="audioUrlInput" placeholder="Paste Direct MP3 URL here..." />
-      <button class="apply-btn" onclick="applyCustomAudio()">Play Custom Song 🎶</button>
-    </div>
-  </div>
-
-  <audio id="romanticAudio" loop preload="auto">
-    <source src="" type="audio/mpeg">
-  </audio>
-
-  <!-- OPENING SCREEN -->
-  <div id="opening-screen">
-    <div class="opening-card">
-      <span class="cra-tl card-rose-accent">🌹</span>
-      <span class="cra-tr card-rose-accent">🌸</span>
-      <span class="cra-bl card-rose-accent">🌸</span>
-      <span class="cra-br card-rose-accent">🌹</span>
-
-      <div class="opening-badge">✨ An Eternal Garden of Love ✨</div>
-      
-      <span class="opening-babu-tag">For My Dearest Babu 💖</span>
-
-      <h1 class="opening-title">For The Most Beautiful Person In My World ❤️</h1>
-      <h2 class="opening-subtitle">8 Months of Us 🌹</h2>
-      
-      <p class="opening-hindi-line">
-        “आठ महीने बीत गए… लेकिन तुम्हें देखकर आज भी दिल पहली बार जैसा ही धड़कता है। ❤️”
-      </p>
-
-      <button class="enter-btn" id="enterHeartBtn">
-        <span>Enter My Heart ❤️</span>
-        <span>🌹</span>
-      </button>
-    </div>
-  </div>
-
-  <!-- MAIN CONTENT -->
-  <div class="main-wrapper" id="mainGarden">
-
-    <!-- HEADER / JOURNEY MILESTONE -->
-    <header class="garden-header">
-      <div class="garden-subtitle-top">Welcome to Our Secret Garden</div>
-      <h1 class="garden-main-title">8 MONTHS OF PURE LOVE 🌹</h1>
-      
-      <div class="garden-anniversary-pill">
-        <span>📅 Celebrating Since: <strong id="annivDatePlaceholder">19 June</strong></span>
-        <span>•</span>
-        <span>Dedicated to: <strong id="nicknamePlaceholder">Babu ❤️</strong></span>
-      </div>
-
-      <div class="love-timer-container">
-        <div class="timer-block">
-          <span class="timer-num" id="countMonths">8</span>
-          <span class="timer-label">Months</span>
-        </div>
-        <div class="timer-block">
-          <span class="timer-num" id="countDays">245</span>
-          <span class="timer-label">Days</span>
-        </div>
-        <div class="timer-block">
-          <span class="timer-num" id="countHours">5,880</span>
-          <span class="timer-label">Hours</span>
-        </div>
-        <div class="timer-block">
-          <span class="timer-num" id="countMins">352,800</span>
-          <span class="timer-label">Minutes of Love</span>
-        </div>
-      </div>
-    </header>
-
-    <!-- SECTION 1: MAIN ROMANTIC MESSAGE -->
-    <section class="romantic-card">
-      <span class="cra-tl card-rose-accent">🌹</span>
-      <span class="cra-tr card-rose-accent">🌹</span>
-      <span class="cra-bl card-rose-accent">🌸</span>
-      <span class="cra-br card-rose-accent">🌸</span>
-
-      <h2 class="message-heading">Happy 8 Months, My Love ❤️</h2>
-      
-      <div class="message-hindi-poem" id="hindiPoemText">
-“तुम मेरी ज़िंदगी का वो खूबसूरत फूल हो,
-जिसकी खुशबू से मेरी पूरी दुनिया महकती है।
-आठ महीने तो बस एक शुरुआत है…
-मेरा दिल तो तुम्हारे साथ पूरी ज़िंदगी बिताना चाहता है। ❤️”
-      </div>
-    </section>
-
-    <!-- SECTION 2: ROMANTIC QUOTE -->
-    <section class="romantic-card quote-card">
-      <div class="quote-wreath">
-        <span>🌹</span>
-        <span>A Promise of Love</span>
-        <span>🌹</span>
-      </div>
-
-      <span class="orbiting-heart oh-1">💖</span>
-      <span class="orbiting-heart oh-2">💕</span>
-      <span class="orbiting-heart oh-3">💗</span>
-      <span class="orbiting-heart oh-4">✨</span>
-
-      <span class="quote-symbol">“</span>
-      
-      <div class="quote-hindi-text">
-मोहब्बत कितनी है तुमसे, ये बता नहीं सकता…<br/>
-बस इतना जानता हूँ,<br/>
-तुम्हारे बिना मेरी दुनिया अधूरी सी लगती है। ❤️
-      </div>
-
-      <span class="quote-symbol" style="line-height:1; transform: rotate(180deg); display:inline-block;">“</span>
-    </section>
-
-    <!-- SECTION 3: FLORAL PHOTO GALLERY -->
-    <section class="romantic-card">
-      <span class="cra-tl card-rose-accent">🌸</span>
-      <span class="cra-tr card-rose-accent">🌸</span>
-      <span class="cra-bl card-rose-accent">🌹</span>
-      <span class="cra-br card-rose-accent">🌹</span>
-
-      <div class="gallery-title-box">
-        <h2 class="gallery-title">Our Beautiful Memories 🌹</h2>
-        <div class="gallery-subtitle">Every Second With You Is A Treasure</div>
-      </div>
-
-      <div class="gallery-grid" id="photoGalleryGrid">
-        <div class="photo-frame" onclick="openLightbox('https://images.unsplash.com/photo-1518895949257-7621c3c786d7?q=80&w=800&auto=format&fit=crop', 'My favorite smile ❤️')">
-          <div class="photo-img-wrap">
-            <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?q=80&w=800&auto=format&fit=crop" alt="My favorite smile" loading="lazy">
-            <span class="photo-frame-decor">🌹</span>
-          </div>
-          <div class="photo-caption-bar">My favorite smile ❤️</div>
-        </div>
-
-        <div class="photo-frame" onclick="openLightbox('https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=800&auto=format&fit=crop', 'My favorite person 🌹')">
-          <div class="photo-img-wrap">
-            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=800&auto=format&fit=crop" alt="My favorite person" loading="lazy">
-            <span class="photo-frame-decor">💖</span>
-          </div>
-          <div class="photo-caption-bar">My favorite person 🌹</div>
-        </div>
-
-        <div class="photo-frame" onclick="openLightbox('https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop', 'One of my favorite memories.')">
-          <div class="photo-img-wrap">
-            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop" alt="Favorite memory" loading="lazy">
-            <span class="photo-frame-decor">🌸</span>
-          </div>
-          <div class="photo-caption-bar">One of my favorite memories.</div>
-        </div>
-
-        <div class="photo-frame" onclick="openLightbox('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=800&auto=format&fit=crop', 'A moment I wish could last forever.')">
-          <div class="photo-img-wrap">
-            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=800&auto=format&fit=crop" alt="Eternal moment" loading="lazy">
-            <span class="photo-frame-decor">✨</span>
-          </div>
-          <div class="photo-caption-bar">A moment I wish could last forever.</div>
-        </div>
-      </div>
-
-      <label class="gallery-upload-trigger" for="userPhotoUploadInput">
-        <span>📸 Click to upload & add your real photos here</span>
-      </label>
-      <input type="file" id="userPhotoUploadInput" accept="image/*" multiple style="display:none;" onchange="handleUserPhotoUpload(event)">
-    </section>
-
-    <!-- SECTION 4: LOVE LETTER -->
-    <section class="letter-card">
-      <div class="letter-stamp">
-        <span>💌</span>
-        <small>JUNE 19</small>
-      </div>
-
-      <h2 class="letter-heading">A Letter From My Heart ❤️</h2>
-      
-      <div class="letter-body">
-मेरी जान,
-
-इन आठ महीनों में शायद मैंने तुम्हें हर बार ये नहीं बताया होगा कि तुम मेरे लिए कितनी खास हो।
-लेकिन सच ये है कि तुम्हारी एक मुस्कान मेरे पूरे दिन को खूबसूरत बना देती है।
-
-तुम्हारे साथ बिताया हर छोटा सा पल मेरे लिए बहुत बड़ा बन जाता है।
-मैं वादा नहीं करता कि हर दिन perfect होगा…
-लेकिन इतना ज़रूर वादा करता हूँ कि हर मुश्किल दिन में तुम्हारा हाथ थामकर तुम्हारे साथ खड़ा रहूँगा।
-
-आठ महीने पूरे हो गए हैं…
-और मेरा दिल आज भी बस एक ही बात कहता है—
-“मुझे तुमसे आज भी उतनी ही मोहब्बत है… और कल उससे भी ज्यादा होगी। ❤️”
-
-Happy 8 Months, My Love. 🌹
-      </div>
-
-      <div style="text-align: center;">
-        <div class="letter-wax-seal">
-          <span>Forever Yours, Babu 💕</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: SPECIAL ROMANTIC LINE -->
-    <section class="showcase-card">
-      <div class="showcase-rose-cluster">
-        <span>🌹</span>
-        <span>🌸</span>
-        <span>🌹</span>
-        <span>🌸</span>
-        <span>🌹</span>
-      </div>
-
-      <div class="showcase-hindi-text">
-“फूलों से भी खूबसूरत है तुम्हारा होना,
-मेरी हर खुशी की वजह है तुम्हारा होना।
-आठ महीने क्या…
-<span class="showcase-hindi-gold">मुझे तो हर जन्म तुम्हारे साथ होना है। ❤️🌹</span>”
-      </div>
-
-      <div style="font-family: var(--font-title); font-size: 32px; color: var(--gold-light); margin-top: 15px;">
-        ~ You & Me, Forever ~
-      </div>
-    </section>
-
-    <!-- SECTION 6: FINAL SURPRISE & BLOOMING ROSE -->
-    <section class="romantic-card surprise-card">
-      <span class="cra-tl card-rose-accent">🌹</span>
-      <span class="cra-tr card-rose-accent">🌹</span>
-      <span class="cra-bl card-rose-accent">🌹</span>
-      <span class="cra-br card-rose-accent">🌹</span>
-
-      <h2 class="surprise-title">One last thing… 🌹</h2>
-      <div class="surprise-prompt">A special secret hidden just for you</div>
-
-      <div class="rose-bloom-btn-wrap" id="roseBloomBtn" onclick="bloomTheRose()">
-        <svg class="big-rose-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M50 85 C 40 95, 20 85, 25 70 C 30 55, 45 70, 50 85 Z" fill="#2d6a4f" class="rose-petal-path"/>
-          <path d="M50 85 C 60 95, 80 85, 75 70 C 70 55, 55 70, 50 85 Z" fill="#40916c" class="rose-petal-path"/>
-          
-          <path d="M50 65 C 20 65, 10 35, 30 20 C 45 10, 50 30, 50 65 Z" fill="#9b111e" class="rose-petal-path petal-outer-1"/>
-          <path d="M50 65 C 80 65, 90 35, 70 20 C 55 10, 50 30, 50 65 Z" fill="#c9184a" class="rose-petal-path petal-outer-2"/>
-          <path d="M30 45 C 30 15, 70 15, 70 45 C 70 65, 30 65, 30 45 Z" fill="#e63946" class="rose-petal-path petal-outer-3"/>
-          
-          <path d="M38 48 C 35 30, 65 30, 62 48 C 60 60, 40 60, 38 48 Z" fill="#ff4d6d" class="rose-petal-path petal-mid"/>
-          <path d="M42 45 C 40 35, 60 35, 58 45 C 55 52, 45 52, 42 45 Z" fill="#ff758f" class="rose-petal-path"/>
-          
-          <circle cx="50" cy="45" r="7" fill="#ffccd5" class="rose-petal-path"/>
-          <circle cx="50" cy="45" r="3" fill="#fff0f3" class="rose-petal-path"/>
+    <!-- Section 1: Hero Cover Page (The Threshold) -->
+    <header class="hero-section">
+        <!-- SVG Flourishes -->
+        <svg class="floral-corner-tl" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 10C25 10 40 25 40 45M10 10C10 25 25 40 45 40M10 10C15 20 20 25 30 30" stroke="#FFB7B2" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="40" cy="45" r="3" fill="#D4AF37"/>
+            <circle cx="45" cy="40" r="3" fill="#D4AF37"/>
+            <circle cx="30" cy="30" r="2.5" fill="#FFB7B2"/>
+        </svg>
+        <svg class="floral-corner-br" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 10C25 10 40 25 40 45M10 10C10 25 25 40 45 40M10 10C15 20 20 25 30 30" stroke="#FFB7B2" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="40" cy="45" r="3" fill="#D4AF37"/>
+            <circle cx="45" cy="40" r="3" fill="#D4AF37"/>
+            <circle cx="30" cy="30" r="2.5" fill="#FFB7B2"/>
         </svg>
 
-        <div class="tap-hint" id="bloomTapHint">
-          <span>✨ Tap the rose to bloom my heart ✨</span>
-        </div>
-      </div>
-
-      <div id="revealed-surprise-content">
-        <div class="surprise-hindi-choice">
-“अगर मुझे पूरी दुनिया में से सिर्फ एक इंसान चुनना हो…<br/>
-तो मैं हर बार तुम्हें ही चुनूँगा। ❤️”
-        </div>
-
-        <div class="surprise-infinity">
-8 Months Together ❤️<br/>
-Forever To Go… ♾️
-        </div>
-
-        <div class="surprise-final-promise">
-“I Love You, My Love. 🌹<br/>
-More than words can ever explain.”
-        </div>
+        <h1 class="hero-title">Us: The Eight-Month Chapter</h1>
+        <p class="hero-sub">A digital archive of our beautiful 240 days together</p>
         
-        <div style="margin-top: 25px; font-family: var(--font-bengali); font-size: 18px; color: var(--rose-crimson); font-family: var(--font-bengali); font-size: 18px; color: var(--rose-crimson); font-weight: 700;">
-          তুমি আমার জীবনের সবচেয়ে সুন্দর উপহার, বাবু ❤️🌹
+        <button class="heart-scroll-btn" onclick="scrollToMemories()" aria-label="Scroll to content">
+            <svg viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 2 7.5 2c1.74 0 3.41.81 4.5 2.09C13.09 2.81 14.76 2 16.5 2 19.58 2 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+        </button>
+    </header>
+
+    <!-- Section 2: Polaroid Memory Grid -->
+    <section class="memory-section" id="memories">
+        <h2 class="section-title">Our Storybook in Frames</h2>
+        <p class="section-subtitle">Chronicles of where we started and the milestones along the way</p>
+        
+        <div class="polaroid-grid">
+            <!-- Polaroid 1: The Origin (Genesis) -->
+            <div class="polaroid-frame">
+                <!-- User: Swap this URL with a photo of your first date or early memory -->
+                <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80" alt="Where It All Began">
+                <div class="polaroid-caption">Where It All Began</div>
+            </div>
+            
+            <!-- Polaroid 2: The Journey (The Shared Adventure) -->
+            <div class="polaroid-frame">
+                <!-- User: Swap this URL with a photo of a trip, date night, or shared adventure -->
+                <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80" alt="Our Favorite Escape">
+                <div class="polaroid-caption">Our Favorite Escape</div>
+            </div>
+            
+            <!-- Polaroid 3: The Milestone (Present Portrait) -->
+            <div class="polaroid-frame">
+                <!-- User: Swap this URL with a recent beautiful photo of you both -->
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80" alt="Eight Months of Us">
+                <div class="polaroid-caption">Eight Months of Us</div>
+            </div>
         </div>
-      </div>
     </section>
+
+    <!-- Section 3: The Poetic Core (Centerpiece Card) -->
+    <section class="poetry-section">
+        <div class="poetry-card">
+            <p class="shayari-devanagari">
+                आठ महीनों का यह खूबसूरत सफ़र, अब रूह का सुकून बन गया है,<br>
+                तेरा हाथ थामे रखना मेरी ज़िंदगी का सबसे हसीन जूनून बन गया है।<br><br>
+                लोग ढूंढते हैं जन्नत बंद आँखों से यहाँ-वहाँ ऐ सनम,<br>
+                मेरे लिए तो तुझमें खो जाना ही खुदा की सबसे बड़ी इबादत बन गया है।
+            </p>
+            <p class="shayari-translit">
+                "Aath mahino ka yeh khoobsurat safar, ab rooh ka sukoon ban gaya hai,<br>
+                Tera haath thaame rakhna meri zindagi ka sabse haseen junoon ban gaya hai.<br>
+                Log dhoondte hain jannat band aankhon se yahan-wahan ae sanam,<br>
+                Mere liye toh तुझमे kho jaana hi khuda ki sabse badi ibaadat ban gaya hai."
+            </p>
+            <p class="shayari-translation">
+                This beautiful journey of eight months has now become the very peace of my soul, holding your hand has transformed into the most beautiful passion of my life. People search for heaven here and there with closed eyes, my beloved, but for me, losing myself in you has become the ultimate form of worship.
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 4: Interactive Secret Envelope Reveal -->
+    <section class="envelope-section">
+        <h2 class="section-title">A Keepsake For You</h2>
+        <p class="section-subtitle">(Click or tap the envelope to open your secret message)</p>
+        
+        <div class="envelope-wrapper" id="envelope-reveal" onclick="toggleEnvelope()">
+            <div class="envelope-flap"></div>
+            <div class="envelope-pocket"></div>
+            <div class="inner-letter">
+                <div class="letter-text">
+                    <h3>My Dearest,</h3>
+                    <p>Happy 8-Month Anniversary! It feels absolutely magical to look back and realize we have spent 240 beautiful days building a world that belongs entirely to us.</p>
+                    <p>Thank you for the endless laughter, the late-night talks, the comfort of your silence, and the safety of your arms. You have made my life infinitely brighter, and every single moment with you is a memory I keep pinned in my heart.</p>
+                    <p>I cherish our past, adore our present, and look forward to every single tomorrow with you.</p>
+                    <p class="letter-signature">Yours Forever ♥</p>
+                    
+                    <!-- Spotify Playlist Embed Module -->
+                    <div class="spotify-container">
+                        <!-- User: Swap this src URL with your own Spotify playlist/song embed link -->
+                        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX7gE8v69ZAdh?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Dynamic Counter Section -->
+    <section class="counter-section">
+        <h2 class="section-title">Our Milestone Tracker</h2>
+        <p class="section-subtitle">Real-time counter celebrating every passing second of our love story</p>
+        
+        <div class="counter-grid">
+            <div class="counter-card">
+                <div class="counter-digits" id="months-val">8</div>
+                <div class="counter-tag">Months</div>
+            </div>
+            <div class="counter-card">
+                <div class="counter-digits" id="weeks-val">35</div>
+                <div class="counter-tag">Weeks</div>
+            </div>
+            <div class="counter-card">
+                <div class="counter-digits" id="days-val">244</div>
+                <div class="counter-tag">Days</div>
+            </div>
+            <div class="counter-card">
+                <div class="counter-digits" id="hours-val">5,856</div>
+                <div class="counter-tag">Hours</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p class="footer-note">Our story continues... ♥</p>
+    </footer>
+
+</div>
+
+<script>
+    // Scroll transition helper
+    function scrollToMemories() {
+        document.getElementById('memories').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Interactive envelope handler
+    function toggleEnvelope() {
+        const envelope = document.getElementById('envelope-reveal');
+        envelope.classList.toggle('open');
+    }
+
+    // Dynamic Relationship Ticker
+    // Adjust this date to the exact starting day of your relationship!
+    const anniversaryDate = new Date('2025-12-24T00:00:00'); 
+
+    function updateMilestones() {
+        const now = new Date();
+        const diffMs = now - anniversaryDate;
+        
+        // Exact calculations
+        const totalDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+        const totalWeeks = Math.floor(totalDays / 7);
+        const totalHours = Math.floor(diffMs / (1000 * 60 * 60));
+        
+        // Exact months calculation
+        let monthsDifference = (now.getFullYear() - anniversaryDate.getFullYear()) * 12;
+        monthsDifference -= anniversaryDate.getMonth();
+        monthsDifference += now.getMonth();
+        
+        // If current day is less than inception day, subtract one month
+        if (now.getDate() < anniversaryDate.getDate()) {
+            monthsDifference--;
+        }
+
+        // Handle negative edge case just in case
+        const displayMonths = monthsDifference < 0 ? 0 : monthsDifference;
+
+        document.getElementById('months-val').innerText = displayMonths;
+        document.getElementById('weeks-val').innerText = totalWeeks.toLocaleString();
+        document.getElementById('days-val').innerText = totalDays.toLocaleString();
+        document.getElementById('hours-val').innerText = totalHours.toLocaleString();
+    }
+
+    // Run dynamic counter update
+    setInterval(updateMilestones, 1000);
+    updateMilestones();
+
+    // Generative Heart Particle Ambient System
+    const background = document.getElementById('ambient-background');
+    const heartPaths = [
+        "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 2 7.5 2c1.74 0 3.41.81 4.5 2.09C13.09 2.81 14.76 2 16.5 2 19.58 2 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+    ];
+    const blushColors = ['#ffccd9', '#ffb7b2', '#ffe5ec', '#ffc2d1', '#fbc4ab'];
+
+    function createHeartParticle() {
+        const size = Math.random() * 18 + 12; // sizes between 12px and 30px
+        const opacity = Math.random() * 0.35 + 0.15; // soft transparency
+        const left = Math.random() * 100; // screen position
+        const duration = Math.random() * 12 + 10; // slow drift (10s to 22s)
+        const delay = Math.random() * 5;
+        const color = blushColors[Math.floor(Math.random() * blushColors.length)];
+
+        const container = document.createElement('div');
+        container.className = 'heart-particle';
+        container.style.width = `${size}px`;
+        container.style.height = `${size}px`;
+        container.style.left = `${left}vw`;
+        container.style.bottom = `-50px`;
+        container.style.opacity = opacity;
+        
+        container.innerHTML = `
+            <svg viewBox="0 0 24 24" fill="${color}" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <path d="${heartPaths}" />
+            </svg>
+        `;
+
+        container.style.animation = `floatUp ${duration}s linear infinite, sway ${Math.random() * 4 + 4}s ease-in-out infinite alternate`;
+        container.style.animationDelay = `${delay}s`;
+
+        background.appendChild(container);
+
+        // Cleanup DOM after element is finished offscreen
+        setTimeout(() => {
+            container.remove();
+        }, (duration + delay) * 1000);
+    }
+
+    // Build initial particle background pool
+    const maxHearts = 20;
+    for (let i = 0; i < maxHearts; i++) {
+        setTimeout(createHeartParticle, i * 600);
+    }
+
+    // Keep generating soft heart accents continuously
+    setInterval(createHeartParticle, 3000);
+</script>
+</body>
+</html>
